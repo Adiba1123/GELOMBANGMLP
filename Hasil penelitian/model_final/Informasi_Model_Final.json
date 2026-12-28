@@ -1,0 +1,38 @@
+{
+    "nama_model": "MLP 32",
+    "algoritma": "Multi-Layer Perceptron Regressor",
+    "hidden_layer_sizes": [
+        32
+    ],
+    "jumlah_fitur": 19,
+    "fitur": [
+        "latitude",
+        "longitude",
+        "u10",
+        "v10",
+        "fg10",
+        "d2m_c",
+        "t2m_c",
+        "msl_hpa",
+        "tp_mm",
+        "mwd_sin",
+        "mwd_cos",
+        "mwp",
+        "swh_t",
+        "swh_lag_1",
+        "swh_lag_2",
+        "jam_sin",
+        "jam_cos",
+        "bulan_sin",
+        "bulan_cos"
+    ],
+    "jumlah_data_training": 157662,
+    "jumlah_data_validation": 52704,
+    "jumlah_data_testing": 52560,
+    "periode_testing": "2025",
+    "target": "target_swh_t1",
+    "satuan_target": "meter",
+    "MAE_testing": 0.00653258,
+    "RMSE_testing": 0.01295712,
+    "R2_testing": 0.99714297
+}
